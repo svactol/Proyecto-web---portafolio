@@ -1,4 +1,4 @@
-# Web de Nombre y apellido
+# Web de Sofia Vacas
 
 Este proyecto es una web de tipo...
 
