@@ -6,13 +6,13 @@
     } from '@/components/ui/carousel'
     import Autoplay from 'embla-carousel-autoplay'
 
-    interface Slide {
+    interface Tema {
     image: string
     word: string
     }
 
     interface Props {
-    slides: Slide[]
+    slides: Tema[]
     autoPlayDelay?: number
     loop?: boolean
     dragFree?: boolean    

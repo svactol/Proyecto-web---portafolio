@@ -1,4 +1,18 @@
 <script lang="ts" setup>
+    import HomeCarrus from '@/components/HomeCarrus.vue';
+
+    interface Tema {
+        image: string
+        word: string
+    }
+
+    const slides: Tema[] = [
+        { image: '/images/home/de.png', word: 'Diseño Editorial' },
+        { image: '/images/home/dg.png', word: 'Diseño Gráfico' },
+        { image: '/images/home/foto.png', word: 'Fotografía' },
+        { image: '/images/home/ilu.png', word: 'Ilustración' },
+        { image: '/images/home/tipo.png', word: 'Tipografía' },
+    ]
 </script>
 
 <template>
@@ -19,9 +33,7 @@
         </div>
     </nav>
 
-    <section class="relative h-screen w-full overflow-hidden">
-
-    </section>
+    <HomeCarrus :slides="slides" />
 
     <footer clas="h-10 bg-white flex items-center justify-center px-6 md:px-16">
         <p class="text-xs">
