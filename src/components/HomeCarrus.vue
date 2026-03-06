@@ -28,7 +28,7 @@
 
 <template>
   <Carousel
-    class="w-full h-[calc(100vh-40px)] mt-10"
+    class="w-full h-screen pt-10"
     :opts="{
       dragFree: props.dragFree,
       loop: props.loop
