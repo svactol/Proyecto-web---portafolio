@@ -1,4 +1,5 @@
 import { createRouter, createWebHashHistory } from "vue-router";
+import Layout from "@/pages/Layout.vue";
 import Home from "@/pages/home/Home.vue";
 import Projects from "@/pages/projects/Projects.vue";
 import About from "@/pages/about/About.vue";
@@ -11,23 +12,29 @@ export const router = createRouter({
   routes: [
     {
       path: '/',
-      name: 'home',
-      component: Home
-    },
-    { 
-      path: '/projects', 
-      name: 'projects', 
-      component: Projects 
-    },
-    { 
-      path: '/about', 
-      name: 'about', 
-      component: About 
-    },
-    { 
-      path: '/contact', 
-      name: 'contact', 
-      component: Contact 
+      component: Layout,
+      children: [
+        { 
+          path: '',
+          name: 'home',
+          component: Home
+        },
+        { 
+          path: 'projects', 
+          name: 'projects', 
+          component: Projects 
+        },
+        { 
+          path: 'about', 
+          name: 'about', 
+          component: About 
+        },
+        { 
+          path: 'contact', 
+          name: 'contact', 
+          component: Contact 
+        }
+      ]
     },
     {
       path: '/:patchMatch(.*)',
