@@ -16,14 +16,14 @@ const dies = ref<DateValue>()
     <div class="flex flex-col lg:flex-row lg:gap-16 lg:justify-center md:items-center w-full md:mx-auto py-20 gap-8 px-5 md:px-20">
         <figure class="flex justify-center min-w-min order-2 lg:order-1 h-100 lg:h-125">
             <img 
-                class="object-contain h-full w-auto rounded-lg transition-all duration-300 hover:scale-105 hover:rounded-2xl hover:shadow-xl"
+                class="object-contain h-full w-auto rounded-lg transition-all duration-300 hover:scale-105 hover:shadow-xl"
                 src="/images/contact/contact.png"
                 alt=""
             >
         </figure>
 
         <div class="flex flex-col gap-4 order-1 lg:text-left w-full lg:w-1/2">
-            <h1 class="font-bold text-xl lg:text-5xl mb-3 text-[#1733B9]">
+            <h1 class="font-bold text-2xl lg:text-5xl mb-3 text-[#1733B9]">
                 Contact me
             </h1>
 
