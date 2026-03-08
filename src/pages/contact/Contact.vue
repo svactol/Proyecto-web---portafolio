@@ -27,7 +27,7 @@ const dies = ref<DateValue>()
                 Contact me
             </h1>
 
-            <p class="mb-3 lg:max-w-l">
+            <p class="mb-3">
                 If you have a design project, collaboration idea, or any questions,
                 feel free to reach out. Fill out the form and I’ll get back to you soon ;)
             </p>
