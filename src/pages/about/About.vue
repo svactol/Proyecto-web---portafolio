@@ -1,4 +1,5 @@
 <script setup lang="ts">
+import Progress from '@/components/ui/progress/Progress.vue';
 import Accordion from '@/components/ui/accordion/Accordion.vue';
 import AccordionContent from '@/components/ui/accordion/AccordionContent.vue';
 import AccordionItem from '@/components/ui/accordion/AccordionItem.vue';
@@ -18,37 +19,65 @@ const imgAbout = ref<string>('about1.png')
             </h1>
 
             <p>
-                 Hi! I'm a <span class="text-[#1733B9] font-medium">Design and Creative Technologies</span> student and an <span class="text-[#1733B9] font-medium">Ecuadorian</span> based in Valencia, Spain. 
+                 Hi! I'm a <span class="text-[#1733B9]">Design and Creative Technologies</span> student and an <span class="text-[#1733B9]">Ecuadorian</span> based in Valencia, Spain. 
                  I'm curious about how ideas turn into visuals and how design shapes the way people experience information, stories, and digital spaces. I enjoy experimenting, learning new tools, and bringing ideas to life.
             </p>
                   
             <Accordion type="single" collapsible class="w-full">
                 <AccordionItem value="education">
-                    <AccordionTrigger>Education</AccordionTrigger>
+                    <AccordionTrigger class="text-base">Education</AccordionTrigger>
                     <AccordionContent class="text-base">
                         <ul>
-                            <li>Primer item</li>
-                            <li>Segundo elemento</li>
-                            <li>Tercer elemento</li>
+                            <li class="grid grid-cols-[1fr_auto] mb-2">
+                                <span>Bachelor in Design and Creative Technologies</span>
+                                <span class="text-right">2024 - Present</span>
+                                <span class="font-light text-[#737373]">Polytechnic University of Valencia | Valencia, Spain</span>
+                            </li>
+
+                            <li class="grid grid-cols-[1fr_auto]">
+                                <span>High School Diploma in Science</span>
+                                <span class="text-right">2023</span>
+                                <span class="font-light text-[#737373]">Unidad Educativa Bilingüe Steiner Internacional | Guayaquil, Ecuador</span>
+                            </li>
                         </ul>
                     </AccordionContent>
                 </AccordionItem>
 
                 <AccordionItem value="technical">
-                    <AccordionTrigger>Technical Skills</AccordionTrigger>
+                    <AccordionTrigger class="text-base">Technical Skills</AccordionTrigger>
                     <AccordionContent class="text-base">
                         <ul>
-                            <li>Adobe Illustrator</li>
-                            <li>Adobe Photoshop</li>
-                            <li>Adobe InDesign</li>
-                            <li>Canva</li>
-                            <li>Figma</li>
+                            <!-- aquí se siguió el ejemplo de progress en shadcn -->
+                            <div class="grid grid-cols-[1fr_160px] items-center"> 
+                                <span>Adobe Illustrator</span>
+                                <Progress :model-value="80" class="w-full"/>
+                            </div>
+
+                            <div class="grid grid-cols-[1fr_160px] items-center">
+                                <span>Adobe Photoshop</span>
+                                <Progress :model-value="55" class="w-full"/>
+                            </div>
+
+                            <div class="grid grid-cols-[1fr_160px] items-center">
+                                <span>Adobe InDesign</span>
+                                <Progress :model-value="60" class="w-full"/>
+                            </div>
+
+                            <div class="grid grid-cols-[1fr_160px] items-center">
+                                <span>Figma</span>
+                                <Progress :model-value="25" class="w-full"/>
+                            </div>
+
+                            <div class="grid grid-cols-[1fr_160px] items-center">
+                                <span>Canva</span>
+                                <Progress :model-value="75" class="w-full"/>
+                            </div>
                         </ul>
                     </AccordionContent>
                 </AccordionItem>
 
                 <AccordionItem value="soft">
-                    <AccordionTrigger>Soft Skills</AccordionTrigger>
+                    <AccordionTrigger class="text-base">Soft Skills</AccordionTrigger>
                     <AccordionContent class="text-base">
                         <ul>
                             <li>Organization and planning</li>
@@ -62,7 +91,7 @@ const imgAbout = ref<string>('about1.png')
                 </AccordionItem>
 
                 <AccordionItem value="languages">
-                    <AccordionTrigger>Languages</AccordionTrigger>
+                    <AccordionTrigger class="text-base">Languages</AccordionTrigger>
                     <AccordionContent class="text-base">
                         <ul>
                             <li>Spanish - Native</li>
@@ -73,7 +102,7 @@ const imgAbout = ref<string>('about1.png')
                 </AccordionItem>
             </Accordion>
 
-            <p class="font-medium italic text-[#1733B9] mb-3">Constantly growing through the process of making.</p>
+            <p class="text-[#1733B9]">Constantly growing through the process of making.</p>
 
         </div>
 
