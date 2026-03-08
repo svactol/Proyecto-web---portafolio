@@ -6,7 +6,7 @@ import { useRouter } from 'vue-router'
 
 const router = useRouter()
 
-const inPagina = 2 
+const inPagina = 3 
 
 const nuncPagina = ref(1)
 
@@ -30,18 +30,18 @@ const paginaNumeri: number[] = [ ...Array(totalPaginae)].map((_, i) => i + 1)
 
 
 <template>
-    <div class="flex flex-col w-full md:mx-auto py-20 gap-8 px-5 md:px-20">
-        <di class="flex flex-col gap-4 lg:text-left w-full lg:w-1/2">
+    <div class="flex flex-col md:mx-auto py-20 gap-8 px-5 md:px-20">
+        <div class="flex flex-col gap-4 lg:text-left w-full">
             <h1 class="font-bold text-2xl lg:text-5xl mb-3 text-[#1733B9]">
                 Projects
             </h1>
 
             <p>A selection of design, illustration and creative projects.</p>
-        </di>
+        </div>
 
-        <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-2 lg:grid-cols-3 gap-8 mt-2">
+        <div class="grid grid-cols-1 lg:grid-cols-3 gap-8 mt-2">
             <Card 
-                class="cursor-pointer hover:shadow-xl transition-all duration-300 group overflow-hidden p-0"
+                class="cursor-pointer hover:scale-105 hover:shadow-xl transition-all duration-300 group overflow-hidden p-0"
                 v-for="project in listaProjects" :key="project.id"
             >
 
@@ -52,11 +52,11 @@ const paginaNumeri: number[] = [ ...Array(totalPaginae)].map((_, i) => i + 1)
                     <img 
                     :src="project.cover"
                     alt=""
-                    class="w-full h-60 object-cover block"
+                    class="w-full h-50 object-cover block"
                     >
                     <div class="px-4 py-4">
-                        <h2 class="font-medium text-lg text-[#1733B9]">{{ project.title }}</h2>
-                        <p class="text-sm">{{ project.year }}</p>
+                        <h2 class="font-medium text-lg text-[#1733B9] mb-1">{{ project.title }}</h2>
+                        <p class="text-sm text-[#737373]">{{ project.tags }}</p>
                     </div>
                 </CardContent>                
             </Card>
@@ -81,7 +81,7 @@ const paginaNumeri: number[] = [ ...Array(totalPaginae)].map((_, i) => i + 1)
                 :class="['w-10 h-10 rounded-md font-medium transition-colors', 
                     nuncPagina === pagina 
                         ? 'bg-[#1733B9] text-white' 
-                        : 'bg-gray-100 hover:bg-[#1733B9] hover:text-white' 
+                        : 'bg-gray-100 hover:bg-[#1732b9af] hover:text-white' 
                 ]"
             >
                 {{ pagina }}
