@@ -4,6 +4,7 @@ import Home from "@/pages/home/Home.vue";
 import Projects from "@/pages/projects/Projects.vue";
 import About from "@/pages/about/About.vue";
 import Contact from "@/pages/contact/Contact.vue";
+import ProjectDetail from "@/pages/projects/ProjectDetail.vue";
 
 
 export const router = createRouter({
@@ -21,8 +22,18 @@ export const router = createRouter({
         },
         { 
           path: 'projects', 
-          name: 'projects', 
-          component: Projects 
+          children: [
+            {
+              path: '', 
+              name: 'projects', 
+              component: Projects
+            },
+            {
+              path: ':id',
+              name: 'project-detail',
+              component: ProjectDetail
+            }
+          ] 
         },
         { 
           path: 'about', 
@@ -37,7 +48,7 @@ export const router = createRouter({
       ]
     },
     {
-      path: '/:patchMatch(.*)',
+      path: '/:pathMatch(.*)*',
       redirect: '/'
     }
   ]

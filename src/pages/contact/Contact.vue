@@ -7,6 +7,7 @@ import { Popover, PopoverTrigger, PopoverContent } from '@/components/ui/popover
 import { Button } from '@/components/ui/button';
 import { Calendar } from '@/components/ui/calendar';
 import type { DateValue } from 'reka-ui';
+import { Textarea } from '@/components/ui/textarea';
 
 const dies = ref<DateValue>()
 </script>
@@ -14,7 +15,7 @@ const dies = ref<DateValue>()
 
 <template>
     <div class="flex flex-col lg:flex-row lg:gap-16 lg:justify-center md:items-center w-full md:mx-auto py-20 gap-8 px-5 md:px-20">
-        <figure class="flex justify-center min-w-min order-2 lg:order-1 h-100 lg:h-125">
+        <figure class="flex justify-center min-w-min order-1 sm:order-1 md:order-1 lg:order-1 h-100 lg:h-125">
             <img 
                 class="object-contain h-full w-auto rounded-lg transition-all duration-300 hover:scale-105 hover:shadow-xl"
                 src="/images/contact/contact.png"
@@ -93,12 +94,12 @@ const dies = ref<DateValue>()
 
                     <div class="space-y-2">
                         <Label for="message">Message</Label>
-                        <textarea
+                        <Textarea
                             id="message"
                             rows="1"
                             class="w-full border border-gray-200 rounded-md p-2 text-sm shadow-xs text-[#1733B9] placeholder:text-[#737373]"
                             placeholder="Tell me about your project or question..."
-                        ></textarea>
+                        ></Textarea>
                     </div>
                 
                 <Button 

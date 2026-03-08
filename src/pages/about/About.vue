@@ -123,7 +123,7 @@ const imgAbout = ref<string>('about1.png')
                 </AccordionItem>
             </Accordion>
 
-            <p class="flex justify-center text-lg italic text-[#1733B9]">Constantly growing through the process of making.</p>
+            <p class="flex justify-center text-lg italic text-[#1733B9] text-center">Constantly growing through the process of making.</p>
 
         </div>
 
