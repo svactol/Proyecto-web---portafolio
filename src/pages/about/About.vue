@@ -46,40 +46,38 @@ const imgAbout = ref<string>('about1.png')
                 <AccordionItem value="technical">
                     <AccordionTrigger class="text-base">Technical Skills</AccordionTrigger>
                     <AccordionContent class="text-base">
-                        <ul>
-                            <!-- aquí se siguió el ejemplo de progress en shadcn -->
-                            <div class="grid grid-cols-[1fr_160px] items-center"> 
-                                <span>Adobe Illustrator</span>
-                                <Progress :model-value="80" class="w-full"/>
-                            </div>
+                        <!-- aquí se siguió el ejemplo de progress en shadcn -->
+                        <div class="grid grid-cols-[1fr_160px] items-center"> 
+                            <span>Adobe Illustrator</span>
+                            <Progress :model-value="80" class="w-full"/>
+                        </div>
 
-                            <div class="grid grid-cols-[1fr_160px] items-center">
-                                <span>Adobe Photoshop</span>
-                                <Progress :model-value="55" class="w-full"/>
-                            </div>
+                        <div class="grid grid-cols-[1fr_160px] items-center">
+                            <span>Adobe Photoshop</span>
+                            <Progress :model-value="55" class="w-full"/>
+                        </div>
 
-                            <div class="grid grid-cols-[1fr_160px] items-center">
-                                <span>Adobe InDesign</span>
-                                <Progress :model-value="60" class="w-full"/>
-                            </div>
+                        <div class="grid grid-cols-[1fr_160px] items-center">
+                            <span>Adobe InDesign</span>
+                            <Progress :model-value="60" class="w-full"/>
+                        </div>
 
-                            <div class="grid grid-cols-[1fr_160px] items-center">
-                                <span>Figma</span>
-                                <Progress :model-value="25" class="w-full"/>
-                            </div>
+                        <div class="grid grid-cols-[1fr_160px] items-center">
+                            <span>Figma</span>
+                            <Progress :model-value="25" class="w-full"/>
+                        </div>
 
-                            <div class="grid grid-cols-[1fr_160px] items-center">
-                                <span>Canva</span>
-                                <Progress :model-value="75" class="w-full"/>
-                            </div>
-                        </ul>
+                        <div class="grid grid-cols-[1fr_160px] items-center">
+                            <span>Canva</span>
+                            <Progress :model-value="75" class="w-full"/>
+                        </div>
                     </AccordionContent>
                 </AccordionItem>
 
                 <AccordionItem value="soft">
                     <AccordionTrigger class="text-base">Soft Skills</AccordionTrigger>
                     <AccordionContent class="text-base">
-                        <ul>
+                        <ul class="grid grid-cols-2">
                             <li>Organization and planning</li>
                             <li>Creativity and visual thinking</li>
                             <li>Attention to detail</li>
@@ -93,16 +91,39 @@ const imgAbout = ref<string>('about1.png')
                 <AccordionItem value="languages">
                     <AccordionTrigger class="text-base">Languages</AccordionTrigger>
                     <AccordionContent class="text-base">
-                        <ul>
-                            <li>Spanish - Native</li>
-                            <li>English - Advanced</li>
-                            <li>French - Basic</li>
-                        </ul>
+                        <div>
+                            <p class="mb-2">Spanish | Native</p>
+                        </div>
+
+                        <div>
+                            <p>English | Advanced</p>
+                            <ul class="font-light text-[#737373]">
+                                <li class="grid grid-cols-[1fr_auto]">
+                                    <span>EF SET Certificate C1 - 68/100</span>
+                                    <span class="text-right">2025</span>
+                                </li>
+                                <li class="grid grid-cols-[1fr_auto]">
+                                    <span>TOEFL B2 - 88/120</span>
+                                    <span class="text-right mb-2">2023</span>
+                                </li>
+                            </ul>
+                        </div>
+
+                        <div>
+                            <p>French | Basic</p>
+                            <ul class="font-light text-[#737373]">
+                                <li class="grid grid-cols-[1fr_auto]">
+                                    <span>DELF A2 - 91/100</span>
+                                    <span class="text-right">2022</span>
+                                </li>
+                            </ul>
+                        </div>
+                       
                     </AccordionContent>
                 </AccordionItem>
             </Accordion>
 
-            <p class="text-[#1733B9]">Constantly growing through the process of making.</p>
+            <p class="flex justify-center text-lg italic text-[#1733B9]">Constantly growing through the process of making.</p>
 
         </div>
 
