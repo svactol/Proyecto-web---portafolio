@@ -12,8 +12,8 @@ const imgAbout = ref<string>('about1.png')
 
 
 <template>
-    <div class="flex flex-col lg:flex-row lg:gap-16 lg:justify-center md:items-center w-full md:mx-auto py-20 gap-8 px-5 md:px-20">
-        <div class="flex flex-col gap-4 lg:text-left w-full lg:w-1/2">
+    <div class="flex flex-col lg:flex-row lg:gap-16 lg:justify-center md:items-center w-full min-h-screen md:mx-auto py-20 gap-8 px-5 md:px-20">
+        <div class="flex flex-col lg:text-left w-full lg:w-1/2">
             <h1 class="font-bold text-2xl lg:text-5xl mb-3 text-[#1733B9]">
                 About me
             </h1>
@@ -46,7 +46,7 @@ const imgAbout = ref<string>('about1.png')
                 <AccordionItem value="technical">
                     <AccordionTrigger class="text-base">Technical Skills</AccordionTrigger>
                     <AccordionContent class="text-base">
-                        <!-- aquí se siguió el ejemplo de progress en shadcn -->
+                        <!-- aquí se siguió el ejemplo de progress de shadcn -->
                         <div class="grid grid-cols-[1fr_160px] items-center"> 
                             <span>Adobe Illustrator</span>
                             <Progress :model-value="80" class="w-full"/>

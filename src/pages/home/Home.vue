@@ -2,11 +2,11 @@
 </script>
 
 <template>
-        <section class="flex items-center justify-center">
+        <section class="h-screen flex items-center justify-center">
             <img 
                 src="/images/home/portada.png" 
                 alt="Sofía Vacas Portfolio"
-                class="w-max h-max object-contain"
+                class="w-full h-full object-cover"
             >
         </section>
 </template>

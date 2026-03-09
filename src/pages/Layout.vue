@@ -20,7 +20,7 @@
             </div>
         </header>
 
-        <main class="px-4 sm:px-6 md:px-10 lg:px-16 xl:px-24">
+        <main class="min-h-screen w-full flex flex-col">
             <RouterView /> 
         </main>
 
@@ -29,7 +29,7 @@
                     <div>
                         <a href="mailto:svactol@bbaa.upv.es" class="hover:underline hover:text-[#324FCD]">svactol@bbaa.upv.es</a>
                     </div>
-                    <div>© 2026 Sofía Vacas T. - Valencia, Spain</div>
+                    <div class="hidden sm:block">© 2026 Sofía Vacas T. - Valencia, Spain</div>
                     <div class="flex gap-4 items-center">
                         <LogoBehance estilus="w-5 h-5 text hover:text-[#324FCD]"/>
                         <Instagram class="w-5 h-5 hover:text-[#324FCD]"/>

@@ -14,7 +14,7 @@ const dies = ref<DateValue>()
 
 
 <template>
-    <div class="flex flex-col lg:flex-row lg:gap-16 lg:justify-center md:items-center w-full md:mx-auto py-20 gap-8 px-5 md:px-20">
+    <div class="flex flex-col lg:flex-row lg:gap-16 lg:justify-center md:items-center w-full min-h-screen md:mx-auto py-20 gap-8 px-5 md:px-20">
         <figure class="flex justify-center min-w-min order-1 sm:order-1 md:order-1 lg:order-1 h-100 lg:h-125">
             <img 
                 class="object-contain h-full w-auto rounded-lg transition-all duration-300 hover:scale-105 hover:shadow-xl"
@@ -23,8 +23,8 @@ const dies = ref<DateValue>()
             >
         </figure>
 
-        <div class="flex flex-col gap-4 order-1 lg:text-left w-full lg:w-1/2">
-            <h1 class="font-bold text-2xl lg:text-5xl mb-3 text-[#1733B9]">
+        <div class="flex flex-col gap-3 order-1 lg:text-left w-full lg:w-1/2">
+            <h1 class="font-bold text-2xl lg:text-5xl mb-2 text-[#1733B9]">
                 Contact me
             </h1>
 
@@ -49,7 +49,7 @@ const dies = ref<DateValue>()
                     <div class="space-y-2">
                         <Label>Proyect type</Label>
                         <Select required>
-                            <SelectTrigger class="border-gray-200 bg-white text-[#1733B9]">
+                            <SelectTrigger class="border-[#ECECEC] bg-white text-[#1733B9]">
                                 <SelectValue placeholder="Select a project type"/>
                             </SelectTrigger>
 
@@ -97,7 +97,7 @@ const dies = ref<DateValue>()
                         <Textarea
                             id="message"
                             rows="1"
-                            class="w-full border border-gray-200 rounded-md p-2 text-sm shadow-xs text-[#1733B9] placeholder:text-[#737373]"
+                            class="w-full border border-[#ECECEC] rounded-md p-2 text-sm shadow-xs text-[#1733B9] placeholder:text-[#737373]"
                             placeholder="Tell me about your project or question..."
                         ></Textarea>
                     </div>
