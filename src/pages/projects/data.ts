@@ -16,7 +16,7 @@ export const projects: Project[] = [
         description: "Experimental typography exploration for the 36 Days of Type challenge. This project was done as part of a Typography class assignment.",
         tags: ["Typography", "Graphic Design"],
         year: 2025,
-        images: ["cover.jpg", "1.jpg", "2.jpg", "3.jpg"]
+        images: ["cover", "1", "2", "3"]
     },
     {
         id: 1,
@@ -25,7 +25,7 @@ export const projects: Project[] = [
         description: "Layout and design of the article 'Salud mental en diseñadores: retos y estrategias para el bienestar' by Elena Martínez-Soriano, completed as part of a Typography class.",
         tags: ["Editorial Design", "Typography"],
         year: 2025,
-        images: ["cover.jpg", "1.jpg", "2.jpg", "3.jpg"]
+        images: ["cover", "1", "2", "3"]
     },
     {
         id: 2,
@@ -34,7 +34,7 @@ export const projects: Project[] = [
         description: "Editorial design project of Ilustración, lenguajes y técnicas inspired by Conan Doyle's classic stories.",
         tags: ["Editorial Design", "Illustration"],
         year: 2025,
-        images: ["cover.jpg", "1.jpg", "2.jpg", "3.jpg"]
+        images: ["cover", "1", "2", "3", "4"]
     },
     {
         id: 3,
@@ -43,7 +43,7 @@ export const projects: Project[] = [
         description: "Board game project focused on promoting mental health, completed as part of the Proyecto Transversal with Claudia Bernabé Añón, Fanny Lau Chen, Marina López Villegas, and Bahar Saricaoglu",
         tags: ["Game Design", "Graphic Design"],
         year: 2025,
-        images: ["cover.jpg", "1.jpg", "2.jpg", "3.jpg"]
+        images: ["cover", "1", "2", "3", "4", "5", "6", "7", "8", "9", "10", "11"]
     },
     {
         id: 4,
@@ -52,7 +52,7 @@ export const projects: Project[] = [
         description: "Volumetric design project creating decorative and functional objects inspired by DOIY Design. Completed in 2025 with Fanny Lau Chen, Lucía Li Miralles, and María José Pineda in Volumen.",
         tags: ["Sculpture", "Modelling"],
         year: 2025,
-        images: ["cover.jpg", "1.jpg", "2.jpg", "3.jpg"]
+        images: ["cover", "1", "2", "3", "4", "5", "6", "7"]
     },
     {
         id: 5,
@@ -61,6 +61,6 @@ export const projects: Project[] = [
         description: "Portrait and still life photography session for the subject 'Fundamentos de la Imagen Digital'. Collaborative work with Claudia Bernabé Añón and Marina López Villegas.",
         tags: ["Photography"],
         year: 2025,
-        images: ["cover.jpg", "1.jpg", "2.jpg", "3.jpg"]
+        images: ["cover", "1", "2", "3", "4", "5", "6"]
     },
 ]
