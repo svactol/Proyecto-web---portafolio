@@ -28,15 +28,19 @@ const imgAbout = ref<string>('about1.png')
                     <AccordionTrigger class="text-base">Education</AccordionTrigger>
                     <AccordionContent class="text-base">
                         <ul>
-                            <li class="grid grid-cols-[1fr_auto] mb-2">
-                                <span>Bachelor in Design and Creative Technologies</span>
-                                <span class="text-right">2024 - Present</span>
+                            <li class="mb-2">
+                                <div class="flex justify-between">
+                                    <span>Bachelor in Design and Creative Technologies</span>
+                                    <span class="text-right">2024 - Present</span>
+                                </div>
                                 <span class="font-light text-[#737373]">Polytechnic University of Valencia | Valencia, Spain</span>
                             </li>
 
-                            <li class="grid grid-cols-[1fr_auto]">
-                                <span>High School Diploma in Science</span>
-                                <span class="text-right">2023</span>
+                            <li class="mb-2">
+                                <div class="flex justify-between">
+                                    <span>High School Diploma in Science</span>
+                                    <span class="text-right">2023</span>
+                                </div>
                                 <span class="font-light text-[#737373]">Unidad Educativa Bilingüe Steiner Internacional | Guayaquil, Ecuador</span>
                             </li>
                         </ul>
