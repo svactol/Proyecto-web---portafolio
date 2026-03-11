@@ -24,7 +24,7 @@ const dies = ref<DateValue>()
         </figure>
 
         <div class="flex flex-col gap-3 order-1 lg:text-left w-full lg:w-1/2">
-            <h1 class="font-bold text-2xl lg:text-5xl mb-2 text-[#1733B9]">
+            <h1 class="font-bold text-3xl lg:text-5xl text-[#1733B9]">
                 Contact me
             </h1>
 

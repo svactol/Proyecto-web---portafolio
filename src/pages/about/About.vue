@@ -14,7 +14,7 @@ const imgAbout = ref<string>('about1.png')
 <template>
     <div class="flex flex-col lg:flex-row lg:gap-16 lg:justify-center md:items-center w-full min-h-screen md:mx-auto py-20 gap-8 px-5 md:px-20">
         <div class="flex flex-col lg:text-left w-full lg:w-1/2">
-            <h1 class="font-bold text-2xl lg:text-5xl mb-3 text-[#1733B9]">
+            <h1 class="font-bold text-3xl lg:text-5xl mb-3 text-[#1733B9]">
                 About me
             </h1>
 

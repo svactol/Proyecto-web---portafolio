@@ -7,6 +7,7 @@ import {
   CarouselNext,
   CarouselPrevious,
 } from '@/components/ui/carousel'
+import { ChevronLeft, ChevronRight } from 'lucide-vue-next'
 
 interface Props {
     photos: string[]
@@ -26,27 +27,31 @@ const props = withDefaults(defineProps<Props>(), {
 
 <template>
     <Carousel
-        class="w-full h-full relative"
+        class="w-full sm:h-[400px] md:h-[600px] lg:h-screen relative"
         :opts="{
             dragFree: props.dragFree,
             loop: props.loop
         }"
         >
-        <CarouselContent class="lg:h-screen">
-            <CarouselItem v-for="(photo, index) in props.photos" :key="index" class="h-full">
-               <Card class="border-none w-full h-full">
-                    <CardContent class="p-0 w-full h-full">
+        <CarouselContent class="h-full m-0 p-0">
+            <CarouselItem v-for="(photo, index) in props.photos" :key="index" class="basis-full p-0 flex justify-center items-center">
+               <Card class="w-full h-full lg:h-screen border-none rounded-none flex-none p-0">
+                    <CardContent class="w-full h-full p-0 flex justify-center items-center">
                         <img 
                         :src="`${ props.basePath }/${ photo }.jpg`" 
                         :alt="`Imagen ${ index + 1 } de proyecto`"
-                        class="w-full lg:h-screen object-cover"
+                        class="w-full h-full object-cover object-center"
                         >
                     </CardContent>
                </Card>
             </CarouselItem>
         </CarouselContent>
-        <CarouselPrevious class="absolute left-4"/>
-        <CarouselNext class="absolute right-4"/>
+        <CarouselPrevious class="left-5 flex items-center">
+            <ChevronLeft/>
+        </CarouselPrevious>
+        <CarouselNext class="right-5 flex items-center">
+            <ChevronRight/>
+        </CarouselNext>
     </Carousel>
 </template>
 

@@ -32,14 +32,14 @@ const paginaNumeri: number[] = [ ...Array(totalPaginae)].map((_, i) => i + 1)
 <template>
     <div class="flex flex-col justify-center min-h-screen w-full max-w-7xl mx-auto py-20 gap-6 px-5 md:px-20">
         <div class="flex flex-col gap-3 lg:text-left w-full">
-            <h1 class="font-bold text-2xl lg:text-5xl mb-4 text-[#1733B9]">
+            <h1 class="font-bold text-3xl lg:text-5xl text-[#1733B9]">
                 Projects
             </h1>
 
             <p>A selection of design, illustration and creative projects.</p>
         </div>
 
-        <div class="grid grid-cols-1 lg:grid-cols-3 md:grid-cols-3 gap-8">
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
             <Card 
                 class="cursor-pointer hover:scale-105 hover:shadow-xl transition-all duration-300 group overflow-hidden p-0"
                 v-for="project in listaProjects" :key="project.id"
