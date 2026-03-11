@@ -17,7 +17,7 @@ const project = ref<Project | undefined>(
 <template>
     <div v-if="project" class="w-full">
         <div class="flex flex-col lg:flex-row w-full">
-            <div class="w-full lg:w-1/3 flex flex-col gap-6 px-5 md:px-20 lg:px-12 pt-20 lg:pt-0 lg:justify-center">
+            <div class="w-full lg:w-1/3 flex flex-col gap-5 px-5 md:px-20 lg:px-12 pt-20 lg:pt-0 lg:justify-center">
                 <div
                     class="flex items-center gap-1 cursor-pointer hover:underline text-[#8c8c8c]"
                     @click="router.push('/projects')"
@@ -36,6 +36,10 @@ const project = ref<Project | undefined>(
 
                 <p class="text-base">
                     {{ project.description }}
+                </p>
+
+                <p v-if="project.team?.length" class="text-sm">
+                    Team: {{ project.team.join(', ') }}
                 </p>
 
                 <div class="flex flex-wrap gap-2">
